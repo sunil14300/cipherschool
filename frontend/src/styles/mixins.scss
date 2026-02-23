@@ -1,0 +1,20 @@
+
+// _mixins.scss
+
+@mixin tablet {
+  @media (min-width: 641px) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: 1024px) {
+    @content;
+  }
+}
+
+@mixin wide {
+  @media (min-width: 1281px) {
+    @content;
+  }
+}

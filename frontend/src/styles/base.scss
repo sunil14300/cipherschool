@@ -1,0 +1,26 @@
+@use "variables";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: variables.$bg-color;
+  color: variables.$text-color;
+}
+
+button {
+  cursor: pointer;
+  padding: variables.$spacing-sm variables.$spacing-md;
+  border-radius: variables.$radius-md;
+  border: none;
+  background-color: variables.$primary-color;
+  color: white;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
